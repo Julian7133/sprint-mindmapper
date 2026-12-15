@@ -18,7 +18,7 @@
     "markmap-view": "^0.18"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65",
+    "@playwright/test": "^1.66",
     "esbuild": "^0.28.0",
     "vitest": "^4.1.12"
   },
