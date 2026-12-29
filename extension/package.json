@@ -12,7 +12,7 @@
     "pack:store": "node scripts/pack-store.mjs"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "jszip": "^3.10.2",
     "markmap-lib": "^0.18",
     "markmap-view": "^0.18"
