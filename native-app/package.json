@@ -21,12 +21,12 @@
     "@tauri-apps/plugin-dialog": "^2.9.0",
     "@tauri-apps/plugin-opener": "^2.7.3",
     "@tauri-apps/plugin-store": "^2.5.1",
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "jszip": "^3.10.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
-    "@tauri-apps/cli": "^2.13.0",
+    "@playwright/test": "^1.66.1",
+    "@tauri-apps/cli": "^2.13.1",
     "d3": "^7.9.2",
     "esbuild": "^0.28.2",
     "markmap-common": "^0.18.7",
